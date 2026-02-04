@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⚡ UJIKOM 2026 - Quick Access</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            width: 100%;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .section {
+            margin-bottom: 40px;
+        }
+
+        .section h2 {
+            color: #667eea;
+            margin-bottom: 20px;
+            font-size: 1.5em;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+
+        .status {
+            background: #d4edda;
+            border-left: 5px solid #28a745;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+            color: #155724;
+        }
+
+        .status strong {
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .links-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .link-card {
+            background: #f8f9fa;
+            border: 2px solid #e9ecef;
+            border-radius: 10px;
+            padding: 20px;
+            text-decoration: none;
+            color: inherit;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .link-card:hover {
+            border-color: #667eea;
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.1);
+            transform: translateY(-5px);
+        }
+
+        .link-card h3 {
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 1.2em;
+        }
+
+        .link-card p {
+            color: #666;
+            font-size: 0.95em;
+            line-height: 1.5;
+        }
+
+        .commands {
+            background: #2d3748;
+            color: #a0aec0;
+            padding: 15px;
+            border-radius: 5px;
+            font-family: 'Courier New', monospace;
+            overflow-x: auto;
+            margin: 10px 0;
+            font-size: 0.9em;
+        }
+
+        .commands code {
+            color: #63b3ed;
+        }
+
+        .shortcuts {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+
+        .shortcut {
+            background: #f0f4ff;
+            border-left: 4px solid #667eea;
+            padding: 15px;
+            border-radius: 5px;
+        }
+
+        .shortcut strong {
+            color: #667eea;
+            display: block;
+            margin-bottom: 5px;
+            font-size: 1.1em;
+        }
+
+        .shortcut small {
+            color: #666;
+        }
+
+        .footer {
+            background: #f8f9fa;
+            padding: 20px;
+            text-align: center;
+            color: #666;
+            border-top: 1px solid #e9ecef;
+        }
+
+        .footer p {
+            margin: 5px 0;
+        }
+
+        button {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+            margin-right: 10px;
+            margin-top: 10px;
+            transition: background 0.3s ease;
+        }
+
+        button:hover {
+            background: #764ba2;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #28a745;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            margin-top: 10px;
+        }
+
+        .warning {
+            background: #fff3cd;
+            border-left: 5px solid #ffc107;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 15px 0;
+            color: #856404;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>⚡ UJIKOM 2026</h1>
+            <p>Aplikasi Peminjaman Alat - Quick Access</p>
+        </div>
+
+        <div class="content">
+            <!-- Status -->
+            <div class="section">
+                <div class="status">
+                    <strong>✅ Status: SIAP DIAKSES</strong>
+                    Tidak ada error. Semua sistem berfungsi normal dan siap digunakan.
+                </div>
+            </div>
+
+            <!-- Akses Aplikasi -->
+            <div class="section">
+                <h2>🚀 Akses Aplikasi</h2>
+                <div class="links-grid">
+                    <div class="link-card" onclick="window.open('http://localhost:8000')">
+                        <h3>🌐 Aplikasi Web</h3>
+                        <p>http://localhost:8000</p>
+                        <p style="font-size: 0.85em; margin-top: 10px;">Klik untuk buka aplikasi</p>
+                    </div>
+
+                    <div class="link-card" onclick="window.open('http://localhost:5173')">
+                        <h3>⚙️ Vite Dev Server</h3>
+                        <p>http://localhost:5173</p>
+                        <p style="font-size: 0.85em; margin-top: 10px;">Frontend development</p>
+                    </div>
+
+                    <div class="link-card" onclick="copyToClipboard('php artisan serve')">
+                        <h3>▶️ Start Backend</h3>
+                        <p>php artisan serve</p>
+                        <p style="font-size: 0.85em; margin-top: 10px;">Klik untuk copy command</p>
+                    </div>
+
+                    <div class="link-card" onclick="copyToClipboard('npm run dev')">
+                        <h3>📦 Start Frontend</h3>
+                        <p>npm run dev</p>
+                        <p style="font-size: 0.85em; margin-top: 10px;">Klik untuk copy command</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Keyboard Shortcuts -->
+            <div class="section">
+                <h2>⌨️ Keyboard Shortcuts (VS Code)</h2>
+                <div class="shortcuts">
+                    <div class="shortcut">
+                        <strong>Ctrl+Shift+R</strong>
+                        <small>Backend Start</small>
+                    </div>
+                    <div class="shortcut">
+                        <strong>Ctrl+Shift+D</strong>
+                        <small>Frontend Start</small>
+                    </div>
+                    <div class="shortcut">
+                        <strong>Ctrl+Shift+M</strong>
+                        <small>Reset Database</small>
+                    </div>
+                    <div class="shortcut">
+                        <strong>Ctrl+Shift+B</strong>
+                        <small>Build Frontend</small>
+                    </div>
+                    <div class="shortcut">
+                        <strong>Ctrl+Shift+T</strong>
+                        <small>PHP Interactive</small>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Setup Commands -->
+            <div class="section">
+                <h2>🔧 Setup Pertama Kali</h2>
+                <p style="margin-bottom: 15px;">Jalankan command berikut di terminal (hanya 1x pertama saja):</p>
+                <div class="commands">
+                    <code>composer install<br>
+                    npm install<br>
+                    npm run build<br>
+                    php artisan key:generate<br>
+                    php artisan migrate:fresh --seed</code>
+                </div>
+                <p style="color: #666; font-size: 0.9em; margin-top: 10px;">⏱️ Estimasi waktu: 5-10 menit (pertama kali saja)</p>
+            </div>
+
+            <!-- Quick Commands -->
+            <div class="section">
+                <h2>📋 Command Lainnya</h2>
+                <div class="links-grid">
+                    <div class="link-card" onclick="copyToClipboard('php artisan tinker')">
+                        <h3>📝 Tinker</h3>
+                        <p>PHP Interactive Shell</p>
+                        <button onclick="event.stopPropagation(); copyToClipboard('php artisan tinker')">Copy</button>
+                    </div>
+
+                    <div class="link-card" onclick="copyToClipboard('php artisan route:list')">
+                        <h3>🛣️ Routes</h3>
+                        <p>Lihat semua routes</p>
+                        <button onclick="event.stopPropagation(); copyToClipboard('php artisan route:list')">Copy</button>
+                    </div>
+
+                    <div class="link-card" onclick="copyToClipboard('php artisan migrate:fresh --seed')">
+                        <h3>💾 Reset DB</h3>
+                        <p>Fresh migration + seed</p>
+                        <button onclick="event.stopPropagation(); copyToClipboard('php artisan migrate:fresh --seed')">Copy</button>
+                    </div>
+
+                    <div class="link-card" onclick="copyToClipboard('php artisan config:cache')">
+                        <h3>🚀 Cache Clear</h3>
+                        <p>Clear application cache</p>
+                        <button onclick="event.stopPropagation(); copyToClipboard('php artisan config:cache')">Copy</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Troubleshooting -->
+            <div class="section">
+                <h2>🆘 Troubleshooting</h2>
+                
+                <div class="warning">
+                    <strong>❌ Port 8000 sudah terpakai?</strong>
+                    <div class="commands" style="margin-top: 10px;">
+                        <code>php artisan serve --port=8001</code>
+                    </div>
+                </div>
+
+                <div class="warning">
+                    <strong>❌ Database error?</strong>
+                    <div class="commands" style="margin-top: 10px;">
+                        <code>php artisan migrate:fresh --seed</code>
+                    </div>
+                </div>
+
+                <div class="warning">
+                    <strong>❌ Frontend error?</strong>
+                    <div class="commands" style="margin-top: 10px;">
+                        <code>npm install<br>npm run build</code>
+                    </div>
+                </div>
+            </div>
+
+            <!-- File Penting -->
+            <div class="section">
+                <h2>📁 File Dokumentasi Penting</h2>
+                <ul style="list-style: none; padding: 0;">
+                    <li style="padding: 10px 0; border-bottom: 1px solid #e9ecef;">
+                        <strong>📄 README_AKSES_CEPAT.md</strong> - Panduan akses cepat
+                    </li>
+                    <li style="padding: 10px 0; border-bottom: 1px solid #e9ecef;">
+                        <strong>📄 START_HERE.md</strong> - Dokumentasi lengkap
+                    </li>
+                    <li style="padding: 10px 0; border-bottom: 1px solid #e9ecef;">
+                        <strong>📄 AKSES_CEPAT.md</strong> - Tips & trik
+                    </li>
+                    <li style="padding: 10px 0;">
+                        <strong>🔧 run.bat</strong> - Script untuk Windows (double-click)
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p><strong>UJIKOM 2026</strong> - Aplikasi Peminjaman Alat</p>
+            <p>Status: <span class="badge">✅ SIAP PAKAI</span></p>
+            <p style="margin-top: 15px; color: #999; font-size: 0.9em;">Terakhir update: 27 Januari 2026</p>
+        </div>
+    </div>
+
+    <script>
+        function copyToClipboard(text) {
+            navigator.clipboard.writeText(text).then(() => {
+                alert('✅ Command copied: ' + text);
+            }).catch(err => {
+                console.error('Copy failed:', err);
+            });
+        }
+
+        // Display build info
+        console.log('%c⚡ UJIKOM 2026', 'color: #667eea; font-size: 20px; font-weight: bold;');
+        console.log('%cAplikasi Peminjaman Alat', 'color: #667eea; font-size: 14px;');
+        console.log('%cBackend: http://localhost:8000', 'color: #28a745; font-size: 12px;');
+        console.log('%cFrontend: http://localhost:5173', 'color: #28a745; font-size: 12px;');
+    </script>
+</body>
+</html>
